@@ -1,0 +1,6 @@
+{
+  "name": "Sharp Scan",
+  "description": "Brand-new offline-capable flagship Android Camera2 app with bundled MediaPipe multi-class full-body Portrait AI, 11 optical bokeh engines, continuous 20x zoom wheel, multi-profile Video Studio with software stabilization, Pro metering, QR scanner, MediaStore gallery, and hardware diagnostics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

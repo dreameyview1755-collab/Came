@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">Sharp Scan</string>
+    <string name="brand_mark">SHARP SCAN</string>
+    <string name="brand_submark">COMPUTATIONAL OPTICS</string>
+    <string name="perm_camera_title">Camera Permission Required</string>
+    <string name="perm_camera_desc">Sharp Scan uses native Camera2 access for live preview, full-body offline Portrait AI, Video Studio, QR scanning, and hardware diagnostics.</string>
+    <string name="action_grant_access">Grant Access</string>
+    <string name="action_open_settings">Open Settings</string>
+    <string name="mode_night">NIGHT</string>
+    <string name="mode_portrait">PORTRAIT</string>
+    <string name="mode_photo">PHOTO</string>
+    <string name="mode_video">VIDEO</string>
+    <string name="mode_pro">PRO</string>
+    <string name="mode_more">MORE</string>
+    <string name="title_settings">Camera Settings</string>
+    <string name="title_diagnostics">Diagnostics &amp; AI</string>
+    <string name="title_gallery">Sharp Scan Gallery</string>
+    <string name="gallery_empty_title">No media captured yet</string>
+    <string name="gallery_empty_desc">Photos, portraits, and videos captured by Sharp Scan save directly to Android MediaStore and appear here.</string>
+</resources>
